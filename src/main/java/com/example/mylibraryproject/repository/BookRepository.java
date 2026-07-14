@@ -1,4 +1,9 @@
 package com.example.mylibraryproject.repository;
 
-public class BookRepository {
+import com.example.mylibraryproject.entity.Book;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface BookRepository extends JpaRepository<Book, Long> {
 }
